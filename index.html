@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Alex<span>.dev</span></a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        id="theme-toggle"
+        class="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        aria-pressed="false"
+      >
+        <span class="theme-icon icon-sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+        </span>
+        <span class="theme-icon icon-moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </span>
+        <span id="theme-label" class="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Frontend Developer &amp; UI Engineer</p>
+        <h1>Building clean, accessible web experiences.</h1>
+        <p class="hero-description">
+          Hi, I'm Alex Rivera. I craft responsive interfaces with semantic HTML,
+          modern CSS, and thoughtful JavaScript.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-card">
+          <p>
+            I enjoy turning complex problems into simple, intuitive designs.
+            My focus is on performance, accessibility, and maintainable code
+            that scales cleanly across devices and themes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-meta">Web App</div>
+            <h3>TaskFlow Board</h3>
+            <p>A lightweight Kanban task tracker with drag-and-drop columns and local persistence.</p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">UI System</div>
+            <h3>Palette Studio</h3>
+            <p>An interactive color token generator with live contrast ratio checks for light and dark themes.</p>
+            <div class="tag-list">
+              <span class="tag">CSS Variables</span>
+              <span class="tag">Accessibility</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">Dashboard</div>
+            <h3>Weather Pulse</h3>
+            <p>A responsive forecast app displaying hourly trends, UV index, and severe weather alerts.</p>
+            <div class="tag-list">
+              <span class="tag">Fetch API</span>
+              <span class="tag">Grid</span>
+              <span class="tag">Responsive</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <ul class="skills-list">
+          <li>Semantic HTML5</li>
+          <li>CSS Grid &amp; Flexbox</li>
+          <li>CSS Custom Properties</li>
+          <li>Vanilla JavaScript (ES6+)</li>
+          <li>DOM Manipulation</li>
+          <li>Responsive Design</li>
+          <li>Web Accessibility (WCAG)</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-card">
+          <p>Interested in collaborating or have a question? Reach out anytime.</p>
+          <a href="mailto:alex@example.com" class="btn btn-primary">alex@example.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Alex Rivera. All rights reserved.</p>
+      <p class="footer-note">Active theme: <strong id="active-theme-text">Light</strong></p>
+    </div>
+  </footer>
+</body>
+</html>
